@@ -12,3 +12,5 @@ position = Vector2(366, 474)
 [node name="Objects" type="Node" parent="." unique_id=303102397]
 
 [node name="Enemies" type="Node" parent="." unique_id=1073803198]
+
+[node name="Background" type="Node" parent="." unique_id=2066396158]
