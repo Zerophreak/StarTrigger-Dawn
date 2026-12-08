@@ -1,10 +1,14 @@
-[gd_scene load_steps=2 format=3 uid="uid://8ej1p4cc3jyq"]
+[gd_scene format=3 uid="uid://8ej1p4cc3jyq"]
 
 [ext_resource type="PackedScene" uid="uid://cuoxx2onyrkhe" path="res://Scenes/Player/Player.tscn" id="1_5ufo3"]
 
-[node name="LevelBase" type="Node2D"]
+[node name="LevelBase" type="Node2D" unique_id=459143385]
 
-[node name="Player" parent="." instance=ExtResource("1_5ufo3")]
+[node name="Player" parent="." unique_id=1116797304 instance=ExtResource("1_5ufo3")]
 position = Vector2(366, 474)
 
-[node name="Camera2D" type="Camera2D" parent="Player"]
+[node name="Camera2D" type="Camera2D" parent="Player" unique_id=1469929971]
+
+[node name="Objects" type="Node" parent="." unique_id=303102397]
+
+[node name="Enemies" type="Node" parent="." unique_id=1073803198]
